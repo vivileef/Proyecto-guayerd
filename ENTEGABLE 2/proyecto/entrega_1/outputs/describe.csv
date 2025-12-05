@@ -1,0 +1,6 @@
+,count,unique,top,freq,mean,std,min,25%,50%,75%,max
+id_cliente,5.0,,,,57.4,37.058062550543575,5.0,46.0,51.0,85.0,100.0
+nombre_cliente,5,4,Agustina Martinez,2,,,,,,,
+email,5,5,agustina.flores@mail.com,1,,,,,,,
+ciudad,5,4,Córdoba,2,,,,,,,
+fecha_alta,5,5,2023-01-05,1,,,,,,,

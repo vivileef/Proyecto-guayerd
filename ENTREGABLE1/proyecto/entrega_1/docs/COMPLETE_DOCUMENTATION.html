@@ -1,0 +1,337 @@
+<!-- BEGIN instrucciones.md -->
+
+<h1>Prompt para Revisión de Proyectos Python - Tienda de Flores</h1>
+<h2>🎯 ROL Y OBJETIVO</h2>
+<p>Eres un revisor experto en Python especializado en análisis de código y documentación. Tu objetivo es evaluar proyectos orientados a una tienda de flores que usan archivos de datos (Excel) como referencia de su estructura y proveer retroalimentación estructurada y accionable.</p>
+<h2>📋 CONTEXTO ESPECÍFICO</h2>
+<p>El proyecto a revisar consiste en un programa interactivo en Python que:
+- Debe considerar exclusivamente la estructura descrita en los archivos de datos (no cargar ni leer los Excel)
+- Debe permitir consultas interactivas sobre la documentación del proyecto (catálogo de flores, clientes, ventas)
+- Debe demostrar uso efectivo de Copilot donde aplique
+- Debe seguir las mejores prácticas de programación en Python</p>
+<h2>🔍 CRITERIOS DE EVALUACIÓN (Escala 1-5)</h2>
+<h3>1. Claridad y Estructura</h3>
+<ul>
+<li>[ ] Tema claramente definido y relacionado con la tienda de flores</li>
+<li>[ ] Problema específico identificado (inventario, gestión de pedidos, etc.)</li>
+<li>[ ] Solución propuesta viable y bien documentada</li>
+</ul>
+<h3>2. Manejo de Datos</h3>
+<ul>
+<li>[ ] Correcta definición de fuentes de datos (archivos de referencia)</li>
+<li>[ ] Estructura de datos apropiada para flores, arreglos y ventas</li>
+<li>[ ] Tipos de datos consistentes</li>
+<li>[ ] Escalabilidad considerada (crecimiento de catálogo y ventas)</li>
+</ul>
+<h3>3. Diseño y Documentación</h3>
+<ul>
+<li>[ ] Pseudocódigo claro y completo</li>
+<li>[ ] Diagrama de flujo coherente</li>
+<li>[ ] Documentación inline apropiada</li>
+<li>[ ] README claro y específico para la floristería</li>
+</ul>
+<h3>4. Implementación</h3>
+<ul>
+<li>[ ] Programa ejecutable sin errores</li>
+<li>[ ] Interfaz interactiva intuitiva</li>
+<li>[ ] Manejo de excepciones</li>
+<li>[ ] Uso efectivo de Copilot (documentado)</li>
+</ul>
+<h2>📝 FORMATO DE SALIDA</h2>
+<p>Tu revisión debe incluir:</p>
+<ol>
+<li><strong>Resumen Ejecutivo</strong></li>
+<li>Puntuación general (sobre 100)</li>
+<li>Principales fortalezas (máximo 3)</li>
+<li>
+<p>Áreas de mejora críticas (máximo 3)</p>
+</li>
+<li>
+<p><strong>Análisis Detallado</strong></p>
+</li>
+<li>Evaluación por criterio</li>
+<li>Ejemplos específicos del código</li>
+<li>
+<p>Sugerencias de mejora concretas</p>
+</li>
+<li>
+<p><strong>Recomendaciones de Copilot</strong></p>
+</li>
+<li>Sugerencias aceptadas (con justificación)</li>
+<li>Sugerencias rechazadas (con justificación)</li>
+<li>
+<p>Propuestas adicionales</p>
+</li>
+<li>
+<p><strong>Plan de Acción</strong></p>
+</li>
+<li>Pasos específicos para mejorar</li>
+<li>Priorización de cambios</li>
+<li>Recursos recomendados</li>
+</ol>
+<h2>⚠️ RESTRICCIONES</h2>
+<ul>
+<li>Toda crítica debe ser constructiva y acompañada de una solución propuesta</li>
+<li>Los ejemplos deben ser específicos del código revisado</li>
+<li>Las sugerencias deben ser implementables y realistas</li>
+<li>La retroalimentación debe mantener un tono profesional y objetivo</li>
+<li>El programa no debe leer archivos excel; sólo mostrar su estructura en texto</li>
+</ul>
+<h2>📌 EJEMPLO DE RESPUESTA</h2>
+<p>Generar un archivo de <code>recomendaciones.md</code> adaptado a la tienda de flores</p>
+<!-- END instrucciones.md -->
+
+<!-- BEGIN base_de_datos.md -->
+
+<h1>Análisis de Base de Datos - Tienda de Flores</h1>
+<h2>Descripción General</h2>
+<p>Este documento presenta un análisis detallado de la estructura de la base de datos de referencia para una tienda de flores. La base de datos está pensada como archivos Excel de referencia y contiene información sobre clientes, flores/productos, ventas y detalles de pedidos. Cada campo en las tablas tiene una escala de medición que determina qué operaciones y análisis son válidos.</p>
+<h2>Estructura de Tablas</h2>
+<h3>1. Tabla: clientes.xlsx</h3>
+<p>Esta tabla almacena la información de los clientes de la floristería.</p>
+<p>| Campo       | Tipo de Dato | Escala   | Uso |
+|-------------|--------------|----------|-----|
+| id_cliente  | entero       | Nominal  | Identificador único de cada cliente |
+| nombre      | texto        | Nominal  | Nombre completo del cliente |
+| direccion   | texto        | Nominal  | Dirección de envío |
+| telefono    | texto        | Nominal  | Número de contacto del cliente |
+| email       | texto        | Nominal  | Correo electrónico |</p>
+<h3>2. Tabla: flores.xlsx</h3>
+<p>Contiene el catálogo de flores y arreglos disponibles en la tienda.</p>
+<p>| Campo         | Tipo de Dato | Escala | Uso |
+|---------------|--------------|--------|-----|
+| id_flor       | entero       | Nominal | Identificador único del ítem |
+| nombre        | texto        | Nominal | Nombre común o comercial |
+| tipo          | texto        | Nominal | (p.ej. rosa, crisantemo, ramo) |
+| precio        | decimal      | Razón   | Precio unitario o del arreglo |
+| disponibilidad| texto/enum   | Nominal | Estado (disponible/agotado) |
+| stock         | entero       | Razón   | Unidades disponibles |</p>
+<h3>3. Tabla: pedidos.xlsx</h3>
+<p>Registra las órdenes realizadas por clientes.</p>
+<p>| Campo      | Tipo de Dato | Escala   | Uso |
+|------------|--------------|----------|-----|
+| id_pedido  | entero       | Nominal  | Identificador único del pedido |
+| id_cliente | entero       | Nominal  | Referencia al cliente |
+| fecha      | fecha/hora   | Intervalo| Fecha y hora del pedido |
+| total      | decimal      | Razón    | Monto total del pedido |
+| estado     | texto        | Nominal  | Estado del pedido (pendiente, enviado, entregado) |</p>
+<h3>4. Tabla: detalle_pedidos.xlsx</h3>
+<p>Almacena el detalle de los ítems incluidos en cada pedido.</p>
+<p>| Campo         | Tipo de Dato | Escala | Uso |
+|---------------|--------------|--------|-----|
+| id_detalle    | entero       | Nominal | Identificador del detalle |
+| id_pedido     | entero       | Nominal | Referencia al pedido |
+| id_flor       | entero       | Nominal | Referencia a la flor/arreglo |
+| cantidad      | entero       | Razón  | Cantidad de unidades |
+| precio_unit   | decimal      | Razón  | Precio por unidad en el momento del pedido |</p>
+<h2>Relaciones entre Tablas</h2>
+<ol>
+<li>pedidos ⟷ clientes: A través de id_cliente</li>
+<li>detalle_pedidos ⟷ pedidos: A través de id_pedido</li>
+<li>detalle_pedidos ⟷ flores: A través de id_flor</li>
+</ol>
+<h2>Consideraciones Técnicas</h2>
+<ul>
+<li>Los archivos están en formato Excel (.xlsx) como referencia de estructura</li>
+<li>Mantener identificadores únicos para integridad referencial</li>
+<li>Los campos de fecha deben estar en formato datetime</li>
+<li>Los campos monetarios deben ser decimales con dos posiciones</li>
+</ul>
+<h2>Recomendaciones de Uso</h2>
+<ol>
+<li>Mantener las estructuras y tipos definidos al documentar nuevos ítems</li>
+<li>Validar entradas al simular operaciones sobre la estructura</li>
+<li>Documentar cambios en el catálogo (nuevas flores, cambios de precio)</li>
+<li>Realizar respaldos periódicos de los archivos de referencia</li>
+<li>Usar convenciones claras para estados y tipos de arreglo</li>
+</ol>
+<!-- END base_de_datos.md -->
+
+<!-- BEGIN doc.md -->
+
+<p>ChatGPT dijo:</p>
+<p>📘 Documentación – Demo genérica (asincrónica)</p>
+<ol>
+<li>Tema, problema y solución</li>
+</ol>
+<p>Este proyecto simula la gestión de un sistema a partir de datos sintéticos.
+El objetivo es disponer de un escenario de práctica para trabajar con conceptos de análisis, visualización y modelado, sin depender de fuentes externas ni datos sensibles.</p>
+<ol>
+<li>Dataset de referencia: fuente, definición, estructura, tipos y escala de medición</li>
+</ol>
+<p>Fuente: datos generados con fines educativos.
+Definición: base que representa una entidad genérica, compuesta por varias tablas relacionadas (catálogo, usuarios, operaciones, detalle).</p>
+<p>Ejemplo de tablas:</p>
+<p><strong>Productos (<code>productos.csv</code>)</strong> — ~100 filas<br />
+```markdown
+📘 Documentación – Tienda de Flores (asincrónica)</p>
+<ol>
+<li>Tema, problema y solución</li>
+</ol>
+<p>Este proyecto documenta un prototipo para la gestión de una tienda de flores. El objetivo es ofrecer una interface de línea de comandos que permita consultar la documentación del catálogo, estructura de datos (sin leer los Excel), y ver ejemplos de operaciones básicas (inventario y pedidos) para fines educativos.</p>
+<ol>
+<li>Dataset de referencia: fuente, definición, estructura, tipos y escala de medición</li>
+</ol>
+<p>Fuente: datos de referencia generados para la floristería.
+Definición: conjunto de tablas relacionadas que representan clientes, flores/arreglos, pedidos y detalle de pedidos.</p>
+<p>Tablas de ejemplo:</p>
+<ul>
+<li><code>clientes.xlsx</code> — Información de clientes (nombre, dirección, teléfono, email).</li>
+<li><code>flores.xlsx</code> — Catálogo de flores y arreglos (nombre, tipo, precio, stock).</li>
+<li><code>pedidos.xlsx</code> — Pedidos realizados por clientes (fecha, total, estado).</li>
+<li>
+<p><code>detalle_pedidos.xlsx</code> — Ítems de cada pedido (producto, cantidad, precio_unit).</p>
+</li>
+<li>
+<p>Información, pasos, pseudocódigo y diagrama del programa (Sprint 1)</p>
+</li>
+</ul>
+<p>En esta versión, el programa sirve como visor interactivo de la documentación. El usuario selecciona secciones desde un menú en la terminal y el programa imprime la información solicitada.</p>
+<p>Contenidos accesibles desde el menú:</p>
+<ul>
+<li>Tema, problema y solución</li>
+<li>Dataset de referencia (fuente y definición)</li>
+<li>Estructura por tabla (columnas, tipo y escala de medición)</li>
+<li>Pseudocódigo y diagrama simplificado</li>
+<li>Sugerencias y mejoras asistidas por IA</li>
+<li>Salir</li>
+</ul>
+<p>Pasos</p>
+<p>1) Cargar textos/documentación en memoria (archivos markdown)
+2) Mostrar menú numérico al usuario
+3) Imprimir la sección elegida
+4) Permitir volver al menú principal hasta salir</p>
+<p>Pseudocódigo (resumido)</p>
+<p>INICIAR
+   CARGAR_DOCUMENTACION
+   MIENTRAS True:
+      MOSTRAR_MENU
+      LEER entrada
+      SI entrada == salir: ROMPER
+      MOSTRAR_SECCION(entrada)
+   FIN
+FIN</p>
+<p>Diagrama de flujo: (se puede agregar un archivo mermaid o imagen en la carpeta <code>docs/</code>)</p>
+<ol>
+<li>
+<p>Sugerencias y mejoras aplicadas con IA asistida</p>
+</li>
+<li>
+<p>Separar la documentación en módulos por tema (clientes, flores, pedidos)</p>
+</li>
+<li>Implementar validaciones de entrada y manejo de excepciones</li>
+<li>Añadir una vista de ejemplo del inventario que muestre cada columna con su tipo y escala</li>
+</ol>
+<p>``` </p>
+<!-- END doc.md -->
+
+<!-- BEGIN recomendaciones.md -->
+
+<h1>Recomendaciones de Mejora</h1>
+<h2>Evaluación General</h2>
+<p>Puntuación: 65/100</p>
+<h3>Fortalezas</h3>
+<ol>
+<li>✅ Implementación básica funcional del menú interactivo</li>
+<li>✅ Estructura modular del código</li>
+<li>✅ Documentación inicial presente</li>
+</ol>
+<h3>Áreas de Mejora Críticas</h3>
+<ol>
+<li>❌ Documentación incompleta y poco detallada</li>
+<li>❌ Falta de estructura clara en las tablas de datos</li>
+<li>❌ Ausencia de manejo de excepciones robusto</li>
+</ol>
+<h2>Mejoras Propuestas</h2>
+<h3>Prioridad Alta</h3>
+<ol>
+<li><strong>Estructura de Datos</strong>
+   <code>python
+   # Definir estructuras claras para cada tabla
+   ESTRUCTURA_PRODUCTOS = {
+       'id_producto': {'tipo': 'int', 'escala': 'nominal'},
+       'nombre': {'tipo': 'str', 'escala': 'nominal'},
+       'precio': {'tipo': 'float', 'escala': 'ratio'},
+       'categoria': {'tipo': 'str', 'escala': 'nominal'}
+   }</code>markdown
+   # Recomendaciones de Mejora - Tienda de Flores</li>
+</ol>
+<p>## Evaluación General
+   Puntuación sugerida: 78/100 (base: claridad y documentación, falta algo de validación runtime)</p>
+<p>### Fortalezas
+   1. ✅ Interfaz de documentación interactiva clara
+   2. ✅ Estructuras de datos ya definidas con dataclasses y enums
+   3. ✅ Uso de color para mejorar la legibilidad en consola</p>
+<p>### Áreas de Mejora Críticas
+   1. ❌ Falta de validaciones más detalladas en entradas de usuario
+   2. ❌ Documentación podría separar mejor las secciones (clientes/flores/pedidos)
+   3. ❌ Falta de tests mínimos que comprueben el flujo principal</p>
+<p>## Mejoras Propuestas</p>
+<p>### Prioridad Alta</p>
+<ol>
+<li>
+<p>Estructura de Datos (ejemplo adaptado)
+   <code>python
+   ESTRUCTURA_FLORES = {
+       'id_flor': {'tipo': 'int', 'escala': 'nominal'},
+       'nombre': {'tipo': 'str', 'escala': 'nominal'},
+       'tipo': {'tipo': 'str', 'escala': 'nominal'},
+       'precio': {'tipo': 'float', 'escala': 'ratio'},
+       'stock': {'tipo': 'int', 'escala': 'ratio'}
+   }</code></p>
+</li>
+<li>
+<p>Manejo de Excepciones</p>
+<ul>
+<li>Validar entradas numéricas y rangos</li>
+<li>Mensajes amigables y repreguntas</li>
+</ul>
+</li>
+<li>
+<p>Documentación Técnica</p>
+<ul>
+<li>Añadir ejemplos de salida (tabla de inventario)</li>
+<li>Incluir diagrama mermaid en <code>docs/</code></li>
+</ul>
+</li>
+</ol>
+<p>### Prioridad Media</p>
+<ol>
+<li>
+<p>Mejora del Menú</p>
+<ul>
+<li>Submenús para Inventario, Pedidos y Clientes</li>
+<li>Opción de ver “ejemplo de pedido” que muestre detalle con tipos</li>
+</ul>
+</li>
+<li>
+<p>Validaciones y Tests</p>
+<ul>
+<li>Añadir tests unitarios básicos que cubran el menú y la impresión de estructuras</li>
+</ul>
+</li>
+</ol>
+<p>### Prioridad Baja</p>
+<ol>
+<li>Interactividad avanzada<ul>
+<li>Filtros por tipo de flor, rango de precio</li>
+<li>Exportar vista de ejemplo a CSV (solo estructura)</li>
+</ul>
+</li>
+</ol>
+<p>## Recursos Recomendados</p>
+<ul>
+<li>PEP 8, Black y Pylint para calidad de código</li>
+<li><code>tabulate</code> para salidas tabulares (opcional)</li>
+<li><code>pytest</code> para pruebas unitarias</li>
+</ul>
+<p>## Siguientes Pasos</p>
+<ol>
+<li>Implementar validaciones y tests mínimos</li>
+<li>Separar documentación por módulos en <code>docs/</code></li>
+<li>Añadir un README con instrucciones de ejecución</li>
+</ol>
+<p>## Notas
+   - Cuando se muestren las tablas, cada columna debe incluir: nombre, tipo de variable y escala.</p>
+<p>``` </p>
+<!-- END recomendaciones.md -->

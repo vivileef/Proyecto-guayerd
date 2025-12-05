@@ -1,0 +1,6 @@
+id_venta,fecha,id_cliente,nombre_cliente,email,medio_pago,total
+1,2024-06-19,62,Guadalupe Romero,guadalupe.romero@mail.com,tarjeta,2902
+2,2024-03-17,49,Olivia Gomez,olivia.gomez@mail.com,qr,34186
+3,2024-01-13,20,Tomas Acosta,tomas.acosta@mail.com,tarjeta,19558
+4,2024-02-27,36,Martina Molina,martina.molina@mail.com,transferencia,15966
+5,2024-06-11,56,Bruno Diaz,bruno.diaz@mail.com,tarjeta,16360

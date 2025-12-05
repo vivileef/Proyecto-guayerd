@@ -1,0 +1,456 @@
+id_venta,id_flor,nombre_producto,cantidad,precio_unitario,importe,nombre,categoria,precio,stock
+1,11,Orquídea Elegante,4,291,1164,Orquídea Elegante,Flores,291,149
+1,1,Rosa Roja,5,2843,14215,Rosa Roja,Flores,2843,85
+1,10,Clavel Blanco,3,3830,11490,Clavel Blanco,Flores,3830,166
+2,20,Ramo Mixto,5,1178,5890,Ramo Mixto,Flores,1178,115
+2,10,Clavel Blanco,1,3830,3830,Clavel Blanco,Flores,3830,166
+2,18,Fresia,3,3366,10098,Fresia,Flores,3366,75
+3,14,Gardenia,5,1089,5445,Gardenia,Flores,1089,109
+3,11,Orquídea Elegante,2,291,582,Orquídea Elegante,Flores,291,149
+3,16,Ranúnculo,1,3820,3820,Ranúnculo,Flores,3820,39
+4,7,Girasol Grande,3,2125,6375,Girasol Grande,Flores,2125,120
+4,14,Gardenia,3,1089,3267,Gardenia,Flores,1089,109
+5,8,Margarita Clásica,4,1532,6128,Margarita Clásica,Flores,1532,105
+5,14,Gardenia,4,1089,4356,Gardenia,Flores,1089,109
+5,6,Lirio Morado,3,3387,10161,Lirio Morado,Flores,3387,77
+6,20,Ramo Mixto,3,1178,3534,Ramo Mixto,Flores,1178,115
+6,5,Lirio Blanco,3,2970,8910,Lirio Blanco,Flores,2970,26
+6,8,Margarita Clásica,4,1532,6128,Margarita Clásica,Flores,1532,105
+7,20,Ramo Mixto,4,1178,4712,Ramo Mixto,Flores,1178,115
+7,13,Hortensia Azul,2,1428,2856,Hortensia Azul,Flores,1428,172
+8,6,Lirio Morado,4,3387,13548,Lirio Morado,Flores,3387,77
+9,18,Fresia,2,3366,6732,Fresia,Flores,3366,75
+9,12,Peonía Rosa,5,3299,16495,Peonía Rosa,Flores,3299,99
+9,14,Gardenia,4,1089,4356,Gardenia,Flores,1089,109
+10,16,Ranúnculo,3,3820,11460,Ranúnculo,Flores,3820,39
+10,15,Gerbera Naranja,2,2130,4260,Gerbera Naranja,Flores,2130,84
+10,4,Tulipán Rojo,4,257,1028,Tulipán Rojo,Flores,257,162
+11,8,Margarita Clásica,3,1532,4596,Margarita Clásica,Flores,1532,105
+12,11,Orquídea Elegante,2,291,582,Orquídea Elegante,Flores,291,149
+13,20,Ramo Mixto,4,1178,4712,Ramo Mixto,Flores,1178,115
+13,16,Ranúnculo,3,3820,11460,Ranúnculo,Flores,3820,39
+13,10,Clavel Blanco,4,3830,15320,Clavel Blanco,Flores,3830,166
+14,12,Peonía Rosa,4,3299,13196,Peonía Rosa,Flores,3299,99
+14,6,Lirio Morado,3,3387,10161,Lirio Morado,Flores,3387,77
+15,15,Gerbera Naranja,2,2130,4260,Gerbera Naranja,Flores,2130,84
+15,17,Anémona,3,402,1206,Anémona,Flores,402,5
+15,17,Anémona,3,402,1206,Anémona,Flores,402,5
+16,13,Hortensia Azul,2,1428,2856,Hortensia Azul,Flores,1428,172
+16,11,Orquídea Elegante,3,291,873,Orquídea Elegante,Flores,291,149
+17,11,Orquídea Elegante,2,291,582,Orquídea Elegante,Flores,291,149
+18,10,Clavel Blanco,3,3830,11490,Clavel Blanco,Flores,3830,166
+18,17,Anémona,2,402,804,Anémona,Flores,402,5
+19,7,Girasol Grande,1,2125,2125,Girasol Grande,Flores,2125,120
+19,13,Hortensia Azul,5,1428,7140,Hortensia Azul,Flores,1428,172
+20,12,Peonía Rosa,5,3299,16495,Peonía Rosa,Flores,3299,99
+20,6,Lirio Morado,5,3387,16935,Lirio Morado,Flores,3387,77
+21,17,Anémona,4,402,1608,Anémona,Flores,402,5
+21,12,Peonía Rosa,5,3299,16495,Peonía Rosa,Flores,3299,99
+21,19,Tulipán Blanco,4,1177,4708,Tulipán Blanco,Flores,1177,76
+22,15,Gerbera Naranja,4,2130,8520,Gerbera Naranja,Flores,2130,84
+23,19,Tulipán Blanco,1,1177,1177,Tulipán Blanco,Flores,1177,76
+24,3,Tulipán Amarillo,3,2052,6156,Tulipán Amarillo,Flores,2052,17
+25,1,Rosa Roja,4,2843,11372,Rosa Roja,Flores,2843,85
+25,3,Tulipán Amarillo,2,2052,4104,Tulipán Amarillo,Flores,2052,17
+25,7,Girasol Grande,5,2125,10625,Girasol Grande,Flores,2125,120
+26,20,Ramo Mixto,5,1178,5890,Ramo Mixto,Flores,1178,115
+26,10,Clavel Blanco,1,3830,3830,Clavel Blanco,Flores,3830,166
+27,7,Girasol Grande,4,2125,8500,Girasol Grande,Flores,2125,120
+27,20,Ramo Mixto,3,1178,3534,Ramo Mixto,Flores,1178,115
+28,14,Gardenia,4,1089,4356,Gardenia,Flores,1089,109
+28,16,Ranúnculo,2,3820,7640,Ranúnculo,Flores,3820,39
+29,5,Lirio Blanco,5,2970,14850,Lirio Blanco,Flores,2970,26
+30,12,Peonía Rosa,5,3299,16495,Peonía Rosa,Flores,3299,99
+31,5,Lirio Blanco,1,2970,2970,Lirio Blanco,Flores,2970,26
+31,8,Margarita Clásica,2,1532,3064,Margarita Clásica,Flores,1532,105
+32,12,Peonía Rosa,1,3299,3299,Peonía Rosa,Flores,3299,99
+32,14,Gardenia,4,1089,4356,Gardenia,Flores,1089,109
+32,16,Ranúnculo,5,3820,19100,Ranúnculo,Flores,3820,39
+33,3,Tulipán Amarillo,5,2052,10260,Tulipán Amarillo,Flores,2052,17
+33,9,Clavel Rosa,1,1542,1542,Clavel Rosa,Flores,1542,135
+34,14,Gardenia,4,1089,4356,Gardenia,Flores,1089,109
+35,20,Ramo Mixto,2,1178,2356,Ramo Mixto,Flores,1178,115
+36,1,Rosa Roja,4,2843,11372,Rosa Roja,Flores,2843,85
+36,19,Tulipán Blanco,5,1177,5885,Tulipán Blanco,Flores,1177,76
+36,10,Clavel Blanco,5,3830,19150,Clavel Blanco,Flores,3830,166
+37,18,Fresia,5,3366,16830,Fresia,Flores,3366,75
+37,19,Tulipán Blanco,4,1177,4708,Tulipán Blanco,Flores,1177,76
+37,1,Rosa Roja,5,2843,14215,Rosa Roja,Flores,2843,85
+38,7,Girasol Grande,2,2125,4250,Girasol Grande,Flores,2125,120
+39,18,Fresia,2,3366,6732,Fresia,Flores,3366,75
+39,4,Tulipán Rojo,3,257,771,Tulipán Rojo,Flores,257,162
+40,2,Rosa Blanca,1,2705,2705,Rosa Blanca,Flores,2705,146
+40,16,Ranúnculo,2,3820,7640,Ranúnculo,Flores,3820,39
+41,9,Clavel Rosa,1,1542,1542,Clavel Rosa,Flores,1542,135
+41,16,Ranúnculo,2,3820,7640,Ranúnculo,Flores,3820,39
+42,6,Lirio Morado,3,3387,10161,Lirio Morado,Flores,3387,77
+42,18,Fresia,5,3366,16830,Fresia,Flores,3366,75
+42,17,Anémona,5,402,2010,Anémona,Flores,402,5
+43,14,Gardenia,5,1089,5445,Gardenia,Flores,1089,109
+43,7,Girasol Grande,2,2125,4250,Girasol Grande,Flores,2125,120
+44,16,Ranúnculo,1,3820,3820,Ranúnculo,Flores,3820,39
+44,4,Tulipán Rojo,3,257,771,Tulipán Rojo,Flores,257,162
+44,7,Girasol Grande,3,2125,6375,Girasol Grande,Flores,2125,120
+45,12,Peonía Rosa,3,3299,9897,Peonía Rosa,Flores,3299,99
+45,14,Gardenia,5,1089,5445,Gardenia,Flores,1089,109
+46,8,Margarita Clásica,3,1532,4596,Margarita Clásica,Flores,1532,105
+46,19,Tulipán Blanco,2,1177,2354,Tulipán Blanco,Flores,1177,76
+47,16,Ranúnculo,3,3820,11460,Ranúnculo,Flores,3820,39
+48,12,Peonía Rosa,5,3299,16495,Peonía Rosa,Flores,3299,99
+48,1,Rosa Roja,4,2843,11372,Rosa Roja,Flores,2843,85
+49,5,Lirio Blanco,1,2970,2970,Lirio Blanco,Flores,2970,26
+50,5,Lirio Blanco,2,2970,5940,Lirio Blanco,Flores,2970,26
+50,5,Lirio Blanco,1,2970,2970,Lirio Blanco,Flores,2970,26
+50,4,Tulipán Rojo,5,257,1285,Tulipán Rojo,Flores,257,162
+51,2,Rosa Blanca,1,2705,2705,Rosa Blanca,Flores,2705,146
+51,18,Fresia,4,3366,13464,Fresia,Flores,3366,75
+52,17,Anémona,1,402,402,Anémona,Flores,402,5
+52,20,Ramo Mixto,1,1178,1178,Ramo Mixto,Flores,1178,115
+53,5,Lirio Blanco,4,2970,11880,Lirio Blanco,Flores,2970,26
+53,3,Tulipán Amarillo,4,2052,8208,Tulipán Amarillo,Flores,2052,17
+54,6,Lirio Morado,5,3387,16935,Lirio Morado,Flores,3387,77
+55,9,Clavel Rosa,5,1542,7710,Clavel Rosa,Flores,1542,135
+56,13,Hortensia Azul,5,1428,7140,Hortensia Azul,Flores,1428,172
+56,14,Gardenia,3,1089,3267,Gardenia,Flores,1089,109
+56,2,Rosa Blanca,1,2705,2705,Rosa Blanca,Flores,2705,146
+57,11,Orquídea Elegante,3,291,873,Orquídea Elegante,Flores,291,149
+57,5,Lirio Blanco,2,2970,5940,Lirio Blanco,Flores,2970,26
+57,4,Tulipán Rojo,2,257,514,Tulipán Rojo,Flores,257,162
+58,19,Tulipán Blanco,2,1177,2354,Tulipán Blanco,Flores,1177,76
+58,15,Gerbera Naranja,2,2130,4260,Gerbera Naranja,Flores,2130,84
+58,6,Lirio Morado,2,3387,6774,Lirio Morado,Flores,3387,77
+59,4,Tulipán Rojo,4,257,1028,Tulipán Rojo,Flores,257,162
+59,16,Ranúnculo,5,3820,19100,Ranúnculo,Flores,3820,39
+59,12,Peonía Rosa,1,3299,3299,Peonía Rosa,Flores,3299,99
+60,4,Tulipán Rojo,3,257,771,Tulipán Rojo,Flores,257,162
+60,3,Tulipán Amarillo,1,2052,2052,Tulipán Amarillo,Flores,2052,17
+61,9,Clavel Rosa,2,1542,3084,Clavel Rosa,Flores,1542,135
+62,2,Rosa Blanca,1,2705,2705,Rosa Blanca,Flores,2705,146
+62,7,Girasol Grande,1,2125,2125,Girasol Grande,Flores,2125,120
+62,16,Ranúnculo,2,3820,7640,Ranúnculo,Flores,3820,39
+63,11,Orquídea Elegante,2,291,582,Orquídea Elegante,Flores,291,149
+63,9,Clavel Rosa,1,1542,1542,Clavel Rosa,Flores,1542,135
+63,8,Margarita Clásica,5,1532,7660,Margarita Clásica,Flores,1532,105
+64,15,Gerbera Naranja,2,2130,4260,Gerbera Naranja,Flores,2130,84
+64,17,Anémona,3,402,1206,Anémona,Flores,402,5
+65,6,Lirio Morado,3,3387,10161,Lirio Morado,Flores,3387,77
+66,14,Gardenia,1,1089,1089,Gardenia,Flores,1089,109
+67,16,Ranúnculo,5,3820,19100,Ranúnculo,Flores,3820,39
+67,11,Orquídea Elegante,4,291,1164,Orquídea Elegante,Flores,291,149
+67,16,Ranúnculo,4,3820,15280,Ranúnculo,Flores,3820,39
+68,15,Gerbera Naranja,5,2130,10650,Gerbera Naranja,Flores,2130,84
+68,19,Tulipán Blanco,2,1177,2354,Tulipán Blanco,Flores,1177,76
+68,13,Hortensia Azul,4,1428,5712,Hortensia Azul,Flores,1428,172
+69,19,Tulipán Blanco,1,1177,1177,Tulipán Blanco,Flores,1177,76
+69,6,Lirio Morado,4,3387,13548,Lirio Morado,Flores,3387,77
+69,13,Hortensia Azul,2,1428,2856,Hortensia Azul,Flores,1428,172
+70,12,Peonía Rosa,4,3299,13196,Peonía Rosa,Flores,3299,99
+71,15,Gerbera Naranja,1,2130,2130,Gerbera Naranja,Flores,2130,84
+71,3,Tulipán Amarillo,1,2052,2052,Tulipán Amarillo,Flores,2052,17
+71,11,Orquídea Elegante,4,291,1164,Orquídea Elegante,Flores,291,149
+72,6,Lirio Morado,4,3387,13548,Lirio Morado,Flores,3387,77
+72,10,Clavel Blanco,1,3830,3830,Clavel Blanco,Flores,3830,166
+73,9,Clavel Rosa,4,1542,6168,Clavel Rosa,Flores,1542,135
+73,2,Rosa Blanca,2,2705,5410,Rosa Blanca,Flores,2705,146
+73,11,Orquídea Elegante,3,291,873,Orquídea Elegante,Flores,291,149
+74,14,Gardenia,4,1089,4356,Gardenia,Flores,1089,109
+74,15,Gerbera Naranja,1,2130,2130,Gerbera Naranja,Flores,2130,84
+75,20,Ramo Mixto,5,1178,5890,Ramo Mixto,Flores,1178,115
+76,20,Ramo Mixto,1,1178,1178,Ramo Mixto,Flores,1178,115
+76,10,Clavel Blanco,1,3830,3830,Clavel Blanco,Flores,3830,166
+77,14,Gardenia,2,1089,2178,Gardenia,Flores,1089,109
+77,12,Peonía Rosa,2,3299,6598,Peonía Rosa,Flores,3299,99
+78,18,Fresia,2,3366,6732,Fresia,Flores,3366,75
+78,13,Hortensia Azul,1,1428,1428,Hortensia Azul,Flores,1428,172
+78,10,Clavel Blanco,5,3830,19150,Clavel Blanco,Flores,3830,166
+79,5,Lirio Blanco,5,2970,14850,Lirio Blanco,Flores,2970,26
+79,2,Rosa Blanca,3,2705,8115,Rosa Blanca,Flores,2705,146
+79,19,Tulipán Blanco,3,1177,3531,Tulipán Blanco,Flores,1177,76
+80,13,Hortensia Azul,3,1428,4284,Hortensia Azul,Flores,1428,172
+80,11,Orquídea Elegante,5,291,1455,Orquídea Elegante,Flores,291,149
+81,7,Girasol Grande,4,2125,8500,Girasol Grande,Flores,2125,120
+82,11,Orquídea Elegante,2,291,582,Orquídea Elegante,Flores,291,149
+82,16,Ranúnculo,1,3820,3820,Ranúnculo,Flores,3820,39
+82,15,Gerbera Naranja,3,2130,6390,Gerbera Naranja,Flores,2130,84
+83,5,Lirio Blanco,3,2970,8910,Lirio Blanco,Flores,2970,26
+83,1,Rosa Roja,4,2843,11372,Rosa Roja,Flores,2843,85
+84,3,Tulipán Amarillo,2,2052,4104,Tulipán Amarillo,Flores,2052,17
+84,13,Hortensia Azul,4,1428,5712,Hortensia Azul,Flores,1428,172
+84,11,Orquídea Elegante,3,291,873,Orquídea Elegante,Flores,291,149
+85,4,Tulipán Rojo,4,257,1028,Tulipán Rojo,Flores,257,162
+86,13,Hortensia Azul,4,1428,5712,Hortensia Azul,Flores,1428,172
+86,19,Tulipán Blanco,2,1177,2354,Tulipán Blanco,Flores,1177,76
+86,1,Rosa Roja,3,2843,8529,Rosa Roja,Flores,2843,85
+87,8,Margarita Clásica,2,1532,3064,Margarita Clásica,Flores,1532,105
+88,12,Peonía Rosa,5,3299,16495,Peonía Rosa,Flores,3299,99
+89,18,Fresia,1,3366,3366,Fresia,Flores,3366,75
+89,11,Orquídea Elegante,4,291,1164,Orquídea Elegante,Flores,291,149
+89,3,Tulipán Amarillo,1,2052,2052,Tulipán Amarillo,Flores,2052,17
+90,10,Clavel Blanco,3,3830,11490,Clavel Blanco,Flores,3830,166
+90,11,Orquídea Elegante,3,291,873,Orquídea Elegante,Flores,291,149
+90,6,Lirio Morado,4,3387,13548,Lirio Morado,Flores,3387,77
+91,2,Rosa Blanca,3,2705,8115,Rosa Blanca,Flores,2705,146
+92,3,Tulipán Amarillo,4,2052,8208,Tulipán Amarillo,Flores,2052,17
+92,19,Tulipán Blanco,3,1177,3531,Tulipán Blanco,Flores,1177,76
+92,1,Rosa Roja,3,2843,8529,Rosa Roja,Flores,2843,85
+93,1,Rosa Roja,5,2843,14215,Rosa Roja,Flores,2843,85
+93,13,Hortensia Azul,1,1428,1428,Hortensia Azul,Flores,1428,172
+93,9,Clavel Rosa,2,1542,3084,Clavel Rosa,Flores,1542,135
+94,20,Ramo Mixto,5,1178,5890,Ramo Mixto,Flores,1178,115
+94,18,Fresia,2,3366,6732,Fresia,Flores,3366,75
+95,1,Rosa Roja,4,2843,11372,Rosa Roja,Flores,2843,85
+96,17,Anémona,1,402,402,Anémona,Flores,402,5
+96,5,Lirio Blanco,4,2970,11880,Lirio Blanco,Flores,2970,26
+97,15,Gerbera Naranja,4,2130,8520,Gerbera Naranja,Flores,2130,84
+98,2,Rosa Blanca,2,2705,5410,Rosa Blanca,Flores,2705,146
+98,2,Rosa Blanca,3,2705,8115,Rosa Blanca,Flores,2705,146
+99,14,Gardenia,3,1089,3267,Gardenia,Flores,1089,109
+100,10,Clavel Blanco,3,3830,11490,Clavel Blanco,Flores,3830,166
+100,20,Ramo Mixto,3,1178,3534,Ramo Mixto,Flores,1178,115
+100,6,Lirio Morado,1,3387,3387,Lirio Morado,Flores,3387,77
+101,5,Lirio Blanco,5,2970,14850,Lirio Blanco,Flores,2970,26
+101,15,Gerbera Naranja,4,2130,8520,Gerbera Naranja,Flores,2130,84
+102,13,Hortensia Azul,5,1428,7140,Hortensia Azul,Flores,1428,172
+102,8,Margarita Clásica,5,1532,7660,Margarita Clásica,Flores,1532,105
+103,11,Orquídea Elegante,3,291,873,Orquídea Elegante,Flores,291,149
+103,5,Lirio Blanco,1,2970,2970,Lirio Blanco,Flores,2970,26
+103,10,Clavel Blanco,4,3830,15320,Clavel Blanco,Flores,3830,166
+104,15,Gerbera Naranja,3,2130,6390,Gerbera Naranja,Flores,2130,84
+105,17,Anémona,3,402,1206,Anémona,Flores,402,5
+106,4,Tulipán Rojo,3,257,771,Tulipán Rojo,Flores,257,162
+107,18,Fresia,4,3366,13464,Fresia,Flores,3366,75
+108,2,Rosa Blanca,5,2705,13525,Rosa Blanca,Flores,2705,146
+108,4,Tulipán Rojo,2,257,514,Tulipán Rojo,Flores,257,162
+108,10,Clavel Blanco,5,3830,19150,Clavel Blanco,Flores,3830,166
+109,20,Ramo Mixto,2,1178,2356,Ramo Mixto,Flores,1178,115
+109,17,Anémona,2,402,804,Anémona,Flores,402,5
+109,7,Girasol Grande,1,2125,2125,Girasol Grande,Flores,2125,120
+110,9,Clavel Rosa,1,1542,1542,Clavel Rosa,Flores,1542,135
+110,19,Tulipán Blanco,2,1177,2354,Tulipán Blanco,Flores,1177,76
+110,4,Tulipán Rojo,3,257,771,Tulipán Rojo,Flores,257,162
+111,20,Ramo Mixto,5,1178,5890,Ramo Mixto,Flores,1178,115
+111,12,Peonía Rosa,5,3299,16495,Peonía Rosa,Flores,3299,99
+112,7,Girasol Grande,2,2125,4250,Girasol Grande,Flores,2125,120
+112,5,Lirio Blanco,2,2970,5940,Lirio Blanco,Flores,2970,26
+112,20,Ramo Mixto,1,1178,1178,Ramo Mixto,Flores,1178,115
+113,3,Tulipán Amarillo,3,2052,6156,Tulipán Amarillo,Flores,2052,17
+114,4,Tulipán Rojo,1,257,257,Tulipán Rojo,Flores,257,162
+114,18,Fresia,3,3366,10098,Fresia,Flores,3366,75
+115,3,Tulipán Amarillo,1,2052,2052,Tulipán Amarillo,Flores,2052,17
+115,3,Tulipán Amarillo,4,2052,8208,Tulipán Amarillo,Flores,2052,17
+116,14,Gardenia,1,1089,1089,Gardenia,Flores,1089,109
+117,20,Ramo Mixto,2,1178,2356,Ramo Mixto,Flores,1178,115
+117,12,Peonía Rosa,5,3299,16495,Peonía Rosa,Flores,3299,99
+117,13,Hortensia Azul,3,1428,4284,Hortensia Azul,Flores,1428,172
+118,7,Girasol Grande,2,2125,4250,Girasol Grande,Flores,2125,120
+119,2,Rosa Blanca,4,2705,10820,Rosa Blanca,Flores,2705,146
+119,13,Hortensia Azul,5,1428,7140,Hortensia Azul,Flores,1428,172
+120,12,Peonía Rosa,3,3299,9897,Peonía Rosa,Flores,3299,99
+120,11,Orquídea Elegante,3,291,873,Orquídea Elegante,Flores,291,149
+120,7,Girasol Grande,5,2125,10625,Girasol Grande,Flores,2125,120
+121,6,Lirio Morado,3,3387,10161,Lirio Morado,Flores,3387,77
+121,19,Tulipán Blanco,1,1177,1177,Tulipán Blanco,Flores,1177,76
+122,9,Clavel Rosa,1,1542,1542,Clavel Rosa,Flores,1542,135
+123,16,Ranúnculo,3,3820,11460,Ranúnculo,Flores,3820,39
+123,12,Peonía Rosa,2,3299,6598,Peonía Rosa,Flores,3299,99
+124,16,Ranúnculo,3,3820,11460,Ranúnculo,Flores,3820,39
+124,6,Lirio Morado,5,3387,16935,Lirio Morado,Flores,3387,77
+125,5,Lirio Blanco,2,2970,5940,Lirio Blanco,Flores,2970,26
+126,5,Lirio Blanco,1,2970,2970,Lirio Blanco,Flores,2970,26
+126,18,Fresia,3,3366,10098,Fresia,Flores,3366,75
+126,1,Rosa Roja,1,2843,2843,Rosa Roja,Flores,2843,85
+127,20,Ramo Mixto,1,1178,1178,Ramo Mixto,Flores,1178,115
+127,18,Fresia,4,3366,13464,Fresia,Flores,3366,75
+127,8,Margarita Clásica,3,1532,4596,Margarita Clásica,Flores,1532,105
+128,14,Gardenia,2,1089,2178,Gardenia,Flores,1089,109
+128,5,Lirio Blanco,2,2970,5940,Lirio Blanco,Flores,2970,26
+129,17,Anémona,2,402,804,Anémona,Flores,402,5
+129,1,Rosa Roja,3,2843,8529,Rosa Roja,Flores,2843,85
+129,2,Rosa Blanca,3,2705,8115,Rosa Blanca,Flores,2705,146
+130,12,Peonía Rosa,5,3299,16495,Peonía Rosa,Flores,3299,99
+130,16,Ranúnculo,2,3820,7640,Ranúnculo,Flores,3820,39
+131,19,Tulipán Blanco,4,1177,4708,Tulipán Blanco,Flores,1177,76
+132,20,Ramo Mixto,2,1178,2356,Ramo Mixto,Flores,1178,115
+132,20,Ramo Mixto,4,1178,4712,Ramo Mixto,Flores,1178,115
+132,10,Clavel Blanco,2,3830,7660,Clavel Blanco,Flores,3830,166
+133,11,Orquídea Elegante,5,291,1455,Orquídea Elegante,Flores,291,149
+133,16,Ranúnculo,3,3820,11460,Ranúnculo,Flores,3820,39
+134,1,Rosa Roja,2,2843,5686,Rosa Roja,Flores,2843,85
+134,16,Ranúnculo,3,3820,11460,Ranúnculo,Flores,3820,39
+135,17,Anémona,5,402,2010,Anémona,Flores,402,5
+136,2,Rosa Blanca,3,2705,8115,Rosa Blanca,Flores,2705,146
+136,7,Girasol Grande,4,2125,8500,Girasol Grande,Flores,2125,120
+137,4,Tulipán Rojo,1,257,257,Tulipán Rojo,Flores,257,162
+137,9,Clavel Rosa,1,1542,1542,Clavel Rosa,Flores,1542,135
+137,7,Girasol Grande,5,2125,10625,Girasol Grande,Flores,2125,120
+138,19,Tulipán Blanco,1,1177,1177,Tulipán Blanco,Flores,1177,76
+139,18,Fresia,1,3366,3366,Fresia,Flores,3366,75
+139,10,Clavel Blanco,4,3830,15320,Clavel Blanco,Flores,3830,166
+140,5,Lirio Blanco,4,2970,11880,Lirio Blanco,Flores,2970,26
+140,19,Tulipán Blanco,2,1177,2354,Tulipán Blanco,Flores,1177,76
+141,9,Clavel Rosa,4,1542,6168,Clavel Rosa,Flores,1542,135
+141,1,Rosa Roja,2,2843,5686,Rosa Roja,Flores,2843,85
+141,4,Tulipán Rojo,5,257,1285,Tulipán Rojo,Flores,257,162
+142,9,Clavel Rosa,3,1542,4626,Clavel Rosa,Flores,1542,135
+142,17,Anémona,4,402,1608,Anémona,Flores,402,5
+142,2,Rosa Blanca,4,2705,10820,Rosa Blanca,Flores,2705,146
+143,16,Ranúnculo,4,3820,15280,Ranúnculo,Flores,3820,39
+143,2,Rosa Blanca,4,2705,10820,Rosa Blanca,Flores,2705,146
+143,12,Peonía Rosa,4,3299,13196,Peonía Rosa,Flores,3299,99
+144,1,Rosa Roja,5,2843,14215,Rosa Roja,Flores,2843,85
+144,8,Margarita Clásica,4,1532,6128,Margarita Clásica,Flores,1532,105
+145,20,Ramo Mixto,4,1178,4712,Ramo Mixto,Flores,1178,115
+145,8,Margarita Clásica,2,1532,3064,Margarita Clásica,Flores,1532,105
+145,5,Lirio Blanco,5,2970,14850,Lirio Blanco,Flores,2970,26
+146,11,Orquídea Elegante,4,291,1164,Orquídea Elegante,Flores,291,149
+147,16,Ranúnculo,4,3820,15280,Ranúnculo,Flores,3820,39
+148,9,Clavel Rosa,5,1542,7710,Clavel Rosa,Flores,1542,135
+148,10,Clavel Blanco,2,3830,7660,Clavel Blanco,Flores,3830,166
+149,19,Tulipán Blanco,1,1177,1177,Tulipán Blanco,Flores,1177,76
+149,10,Clavel Blanco,4,3830,15320,Clavel Blanco,Flores,3830,166
+149,7,Girasol Grande,2,2125,4250,Girasol Grande,Flores,2125,120
+150,10,Clavel Blanco,3,3830,11490,Clavel Blanco,Flores,3830,166
+150,19,Tulipán Blanco,4,1177,4708,Tulipán Blanco,Flores,1177,76
+150,3,Tulipán Amarillo,3,2052,6156,Tulipán Amarillo,Flores,2052,17
+151,14,Gardenia,4,1089,4356,Gardenia,Flores,1089,109
+151,14,Gardenia,4,1089,4356,Gardenia,Flores,1089,109
+152,8,Margarita Clásica,5,1532,7660,Margarita Clásica,Flores,1532,105
+153,12,Peonía Rosa,1,3299,3299,Peonía Rosa,Flores,3299,99
+153,14,Gardenia,3,1089,3267,Gardenia,Flores,1089,109
+154,14,Gardenia,5,1089,5445,Gardenia,Flores,1089,109
+155,19,Tulipán Blanco,1,1177,1177,Tulipán Blanco,Flores,1177,76
+156,2,Rosa Blanca,3,2705,8115,Rosa Blanca,Flores,2705,146
+157,18,Fresia,1,3366,3366,Fresia,Flores,3366,75
+157,3,Tulipán Amarillo,2,2052,4104,Tulipán Amarillo,Flores,2052,17
+158,4,Tulipán Rojo,1,257,257,Tulipán Rojo,Flores,257,162
+158,11,Orquídea Elegante,3,291,873,Orquídea Elegante,Flores,291,149
+158,20,Ramo Mixto,5,1178,5890,Ramo Mixto,Flores,1178,115
+159,12,Peonía Rosa,2,3299,6598,Peonía Rosa,Flores,3299,99
+160,3,Tulipán Amarillo,2,2052,4104,Tulipán Amarillo,Flores,2052,17
+160,8,Margarita Clásica,1,1532,1532,Margarita Clásica,Flores,1532,105
+160,19,Tulipán Blanco,1,1177,1177,Tulipán Blanco,Flores,1177,76
+161,16,Ranúnculo,3,3820,11460,Ranúnculo,Flores,3820,39
+161,19,Tulipán Blanco,5,1177,5885,Tulipán Blanco,Flores,1177,76
+162,1,Rosa Roja,5,2843,14215,Rosa Roja,Flores,2843,85
+163,3,Tulipán Amarillo,1,2052,2052,Tulipán Amarillo,Flores,2052,17
+163,6,Lirio Morado,3,3387,10161,Lirio Morado,Flores,3387,77
+164,9,Clavel Rosa,3,1542,4626,Clavel Rosa,Flores,1542,135
+164,1,Rosa Roja,2,2843,5686,Rosa Roja,Flores,2843,85
+165,10,Clavel Blanco,2,3830,7660,Clavel Blanco,Flores,3830,166
+165,13,Hortensia Azul,2,1428,2856,Hortensia Azul,Flores,1428,172
+166,1,Rosa Roja,5,2843,14215,Rosa Roja,Flores,2843,85
+166,5,Lirio Blanco,2,2970,5940,Lirio Blanco,Flores,2970,26
+166,4,Tulipán Rojo,2,257,514,Tulipán Rojo,Flores,257,162
+167,20,Ramo Mixto,4,1178,4712,Ramo Mixto,Flores,1178,115
+167,17,Anémona,5,402,2010,Anémona,Flores,402,5
+168,1,Rosa Roja,5,2843,14215,Rosa Roja,Flores,2843,85
+169,4,Tulipán Rojo,3,257,771,Tulipán Rojo,Flores,257,162
+170,15,Gerbera Naranja,2,2130,4260,Gerbera Naranja,Flores,2130,84
+170,8,Margarita Clásica,3,1532,4596,Margarita Clásica,Flores,1532,105
+170,18,Fresia,4,3366,13464,Fresia,Flores,3366,75
+171,11,Orquídea Elegante,1,291,291,Orquídea Elegante,Flores,291,149
+171,15,Gerbera Naranja,5,2130,10650,Gerbera Naranja,Flores,2130,84
+171,20,Ramo Mixto,4,1178,4712,Ramo Mixto,Flores,1178,115
+172,3,Tulipán Amarillo,4,2052,8208,Tulipán Amarillo,Flores,2052,17
+172,17,Anémona,1,402,402,Anémona,Flores,402,5
+173,20,Ramo Mixto,3,1178,3534,Ramo Mixto,Flores,1178,115
+174,12,Peonía Rosa,3,3299,9897,Peonía Rosa,Flores,3299,99
+175,6,Lirio Morado,3,3387,10161,Lirio Morado,Flores,3387,77
+175,20,Ramo Mixto,4,1178,4712,Ramo Mixto,Flores,1178,115
+176,11,Orquídea Elegante,2,291,582,Orquídea Elegante,Flores,291,149
+176,14,Gardenia,4,1089,4356,Gardenia,Flores,1089,109
+176,5,Lirio Blanco,1,2970,2970,Lirio Blanco,Flores,2970,26
+177,20,Ramo Mixto,2,1178,2356,Ramo Mixto,Flores,1178,115
+177,3,Tulipán Amarillo,1,2052,2052,Tulipán Amarillo,Flores,2052,17
+177,19,Tulipán Blanco,5,1177,5885,Tulipán Blanco,Flores,1177,76
+178,10,Clavel Blanco,5,3830,19150,Clavel Blanco,Flores,3830,166
+178,12,Peonía Rosa,3,3299,9897,Peonía Rosa,Flores,3299,99
+179,8,Margarita Clásica,1,1532,1532,Margarita Clásica,Flores,1532,105
+179,19,Tulipán Blanco,1,1177,1177,Tulipán Blanco,Flores,1177,76
+180,4,Tulipán Rojo,4,257,1028,Tulipán Rojo,Flores,257,162
+181,8,Margarita Clásica,2,1532,3064,Margarita Clásica,Flores,1532,105
+181,12,Peonía Rosa,1,3299,3299,Peonía Rosa,Flores,3299,99
+181,16,Ranúnculo,3,3820,11460,Ranúnculo,Flores,3820,39
+182,9,Clavel Rosa,2,1542,3084,Clavel Rosa,Flores,1542,135
+182,11,Orquídea Elegante,2,291,582,Orquídea Elegante,Flores,291,149
+183,6,Lirio Morado,3,3387,10161,Lirio Morado,Flores,3387,77
+184,14,Gardenia,1,1089,1089,Gardenia,Flores,1089,109
+185,14,Gardenia,1,1089,1089,Gardenia,Flores,1089,109
+186,16,Ranúnculo,4,3820,15280,Ranúnculo,Flores,3820,39
+186,3,Tulipán Amarillo,3,2052,6156,Tulipán Amarillo,Flores,2052,17
+186,16,Ranúnculo,2,3820,7640,Ranúnculo,Flores,3820,39
+187,12,Peonía Rosa,3,3299,9897,Peonía Rosa,Flores,3299,99
+187,19,Tulipán Blanco,4,1177,4708,Tulipán Blanco,Flores,1177,76
+188,11,Orquídea Elegante,3,291,873,Orquídea Elegante,Flores,291,149
+188,9,Clavel Rosa,1,1542,1542,Clavel Rosa,Flores,1542,135
+189,16,Ranúnculo,5,3820,19100,Ranúnculo,Flores,3820,39
+189,3,Tulipán Amarillo,4,2052,8208,Tulipán Amarillo,Flores,2052,17
+189,9,Clavel Rosa,4,1542,6168,Clavel Rosa,Flores,1542,135
+190,8,Margarita Clásica,5,1532,7660,Margarita Clásica,Flores,1532,105
+190,11,Orquídea Elegante,4,291,1164,Orquídea Elegante,Flores,291,149
+190,7,Girasol Grande,2,2125,4250,Girasol Grande,Flores,2125,120
+191,3,Tulipán Amarillo,1,2052,2052,Tulipán Amarillo,Flores,2052,17
+191,3,Tulipán Amarillo,2,2052,4104,Tulipán Amarillo,Flores,2052,17
+192,5,Lirio Blanco,2,2970,5940,Lirio Blanco,Flores,2970,26
+192,20,Ramo Mixto,2,1178,2356,Ramo Mixto,Flores,1178,115
+192,2,Rosa Blanca,3,2705,8115,Rosa Blanca,Flores,2705,146
+193,13,Hortensia Azul,4,1428,5712,Hortensia Azul,Flores,1428,172
+193,11,Orquídea Elegante,5,291,1455,Orquídea Elegante,Flores,291,149
+194,18,Fresia,1,3366,3366,Fresia,Flores,3366,75
+194,19,Tulipán Blanco,3,1177,3531,Tulipán Blanco,Flores,1177,76
+195,19,Tulipán Blanco,2,1177,2354,Tulipán Blanco,Flores,1177,76
+195,6,Lirio Morado,1,3387,3387,Lirio Morado,Flores,3387,77
+195,10,Clavel Blanco,2,3830,7660,Clavel Blanco,Flores,3830,166
+196,4,Tulipán Rojo,4,257,1028,Tulipán Rojo,Flores,257,162
+197,5,Lirio Blanco,2,2970,5940,Lirio Blanco,Flores,2970,26
+197,16,Ranúnculo,3,3820,11460,Ranúnculo,Flores,3820,39
+198,3,Tulipán Amarillo,1,2052,2052,Tulipán Amarillo,Flores,2052,17
+199,15,Gerbera Naranja,1,2130,2130,Gerbera Naranja,Flores,2130,84
+199,13,Hortensia Azul,3,1428,4284,Hortensia Azul,Flores,1428,172
+200,8,Margarita Clásica,3,1532,4596,Margarita Clásica,Flores,1532,105
+200,3,Tulipán Amarillo,2,2052,4104,Tulipán Amarillo,Flores,2052,17
+200,4,Tulipán Rojo,1,257,257,Tulipán Rojo,Flores,257,162
+201,18,Fresia,2,3366,6732,Fresia,Flores,3366,75
+202,8,Margarita Clásica,2,1532,3064,Margarita Clásica,Flores,1532,105
+202,20,Ramo Mixto,2,1178,2356,Ramo Mixto,Flores,1178,115
+202,10,Clavel Blanco,1,3830,3830,Clavel Blanco,Flores,3830,166
+203,4,Tulipán Rojo,1,257,257,Tulipán Rojo,Flores,257,162
+203,13,Hortensia Azul,5,1428,7140,Hortensia Azul,Flores,1428,172
+203,17,Anémona,1,402,402,Anémona,Flores,402,5
+204,17,Anémona,4,402,1608,Anémona,Flores,402,5
+205,15,Gerbera Naranja,5,2130,10650,Gerbera Naranja,Flores,2130,84
+205,12,Peonía Rosa,2,3299,6598,Peonía Rosa,Flores,3299,99
+205,18,Fresia,2,3366,6732,Fresia,Flores,3366,75
+206,6,Lirio Morado,4,3387,13548,Lirio Morado,Flores,3387,77
+207,17,Anémona,3,402,1206,Anémona,Flores,402,5
+207,6,Lirio Morado,5,3387,16935,Lirio Morado,Flores,3387,77
+207,20,Ramo Mixto,1,1178,1178,Ramo Mixto,Flores,1178,115
+208,15,Gerbera Naranja,3,2130,6390,Gerbera Naranja,Flores,2130,84
+208,18,Fresia,3,3366,10098,Fresia,Flores,3366,75
+208,12,Peonía Rosa,2,3299,6598,Peonía Rosa,Flores,3299,99
+209,7,Girasol Grande,3,2125,6375,Girasol Grande,Flores,2125,120
+209,7,Girasol Grande,4,2125,8500,Girasol Grande,Flores,2125,120
+210,8,Margarita Clásica,5,1532,7660,Margarita Clásica,Flores,1532,105
+210,8,Margarita Clásica,2,1532,3064,Margarita Clásica,Flores,1532,105
+210,7,Girasol Grande,5,2125,10625,Girasol Grande,Flores,2125,120
+211,18,Fresia,1,3366,3366,Fresia,Flores,3366,75
+211,3,Tulipán Amarillo,3,2052,6156,Tulipán Amarillo,Flores,2052,17
+211,4,Tulipán Rojo,5,257,1285,Tulipán Rojo,Flores,257,162
+212,19,Tulipán Blanco,4,1177,4708,Tulipán Blanco,Flores,1177,76
+213,4,Tulipán Rojo,2,257,514,Tulipán Rojo,Flores,257,162
+213,1,Rosa Roja,2,2843,5686,Rosa Roja,Flores,2843,85
+213,4,Tulipán Rojo,2,257,514,Tulipán Rojo,Flores,257,162
+214,13,Hortensia Azul,4,1428,5712,Hortensia Azul,Flores,1428,172
+214,10,Clavel Blanco,2,3830,7660,Clavel Blanco,Flores,3830,166
+214,20,Ramo Mixto,3,1178,3534,Ramo Mixto,Flores,1178,115
+215,16,Ranúnculo,4,3820,15280,Ranúnculo,Flores,3820,39
+215,1,Rosa Roja,1,2843,2843,Rosa Roja,Flores,2843,85
+215,20,Ramo Mixto,3,1178,3534,Ramo Mixto,Flores,1178,115
+216,10,Clavel Blanco,1,3830,3830,Clavel Blanco,Flores,3830,166
+216,9,Clavel Rosa,2,1542,3084,Clavel Rosa,Flores,1542,135
+217,13,Hortensia Azul,5,1428,7140,Hortensia Azul,Flores,1428,172
+218,13,Hortensia Azul,5,1428,7140,Hortensia Azul,Flores,1428,172
+218,14,Gardenia,2,1089,2178,Gardenia,Flores,1089,109
+218,4,Tulipán Rojo,1,257,257,Tulipán Rojo,Flores,257,162
+219,9,Clavel Rosa,3,1542,4626,Clavel Rosa,Flores,1542,135
+220,10,Clavel Blanco,4,3830,15320,Clavel Blanco,Flores,3830,166

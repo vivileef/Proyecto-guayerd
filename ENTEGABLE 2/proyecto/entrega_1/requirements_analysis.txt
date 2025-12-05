@@ -1,0 +1,8 @@
+# Requirements for data analysis tasks
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+jupyter
+openpyxl
